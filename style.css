@@ -1,0 +1,112 @@
+/* General page style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #F7F8FA;
+}
+
+a {
+    color: #356AE6;
+}
+
+/* Header and navigation */
+header {
+    background-color: white;
+    text-align: center;
+    padding: 24px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin: 0 0 8px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 4px 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Content sections */
+main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+section {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-top: 0;
+    color: #356AE6;
+}
+
+/* Table */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 500px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #dddddd;
+}
+
+th {
+    background-color: #356AE6;
+    color: white;
+}
+
+td:first-child {
+    font-weight: bold;
+}
+
+/* Video player */
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 16px;
+    color: #555555;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    main {
+        padding: 16px 10px;
+    }
+
+    section {
+        padding: 16px;
+    }
+}
